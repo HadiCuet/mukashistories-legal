@@ -1,0 +1,36 @@
+{
+  "active": true,
+  "emoji": "🌱",
+  "reason": {
+    "default": "New Year, New Words",
+    "ja": "新しい年に、新しいことば",
+    "es": "Año nuevo, palabras nuevas",
+    "zh": "新年新词汇",
+    "fr": "Nouvelle année, nouveaux mots",
+    "de": "Neues Jahr, neue Wörter",
+    "ko": "새해, 새 단어",
+    "it": "Anno nuovo, parole nuove",
+    "bn": "নতুন বছর, নতুন শব্দ",
+    "ar": "عام جديد، كلمات جديدة",
+    "pt": "Ano novo, palavras novas",
+    "ru": "Новый год — новые слова",
+    "tr": "Yeni Yıl, Yeni Kelimeler",
+    "id": "Tahun Baru, Kata Baru"
+  },
+  "blurb": {
+    "default": "A new year of stories in two languages",
+    "ja": "2つの言語のお話で、新しい一年を",
+    "es": "Un año nuevo lleno de cuentos en dos idiomas",
+    "zh": "新的一年，用两种语言读故事",
+    "fr": "Une nouvelle année d’histoires en deux langues",
+    "de": "Ein neues Jahr voller Geschichten in zwei Sprachen",
+    "ko": "두 언어 이야기와 함께하는 새해",
+    "it": "Un anno nuovo di storie in due lingue",
+    "bn": "দুই ভাষার গল্পে ভরা নতুন বছর",
+    "ar": "عام جديد مليء بالقصص بلغتين",
+    "pt": "Um ano novo cheio de histórias em dois idiomas",
+    "ru": "Новый год со сказками на двух языках",
+    "tr": "İki dilde hikayelerle dolu yeni bir yıl",
+    "id": "Tahun baru penuh cerita dalam dua bahasa"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "active": true,
+  "emoji": "🎉",
+  "reason": {
+    "default": "Year-End Special",
+    "ja": "年末年始スペシャル",
+    "es": "Especial de fin de año",
+    "zh": "年末特惠",
+    "fr": "Offre de fin d’année",
+    "de": "Angebot zum Jahresende",
+    "ko": "연말 스페셜",
+    "it": "Speciale di fine anno",
+    "bn": "বছর শেষের বিশেষ অফার",
+    "ar": "عرض نهاية العام",
+    "pt": "Especial de fim de ano",
+    "ru": "Новогодняя акция",
+    "tr": "Yıl Sonu Fırsatı",
+    "id": "Spesial Akhir Tahun"
+  },
+  "blurb": {
+    "default": "Our lowest price this season",
+    "ja": "今シーズンの最安値",
+    "es": "Nuestro precio más bajo de la temporada",
+    "zh": "本季最低价",
+    "fr": "Notre prix le plus bas de la saison",
+    "de": "Unser günstigster Preis der Saison",
+    "ko": "이번 시즌 최저가",
+    "it": "Il nostro prezzo più basso della stagione",
+    "bn": "এই মৌসুমে আমাদের সবচেয়ে কম দাম",
+    "ar": "أقل سعر لدينا هذا الموسم",
+    "pt": "Nosso menor preço da temporada",
+    "ru": "Самая низкая цена в этом сезоне",
+    "tr": "Bu sezonun en düşük fiyatı",
+    "id": "Harga terendah kami musim ini"
+  }
+}

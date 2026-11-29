@@ -1,0 +1,47 @@
+name: Sale messages
+
+on:
+  schedule:
+    - cron: "0 18 16 12 *"
+    - cron: "0 8 1 1 *"
+    - cron: "0 12 1 2 *"
+    # Daily catch-up in case a run above is delayed or fails.
+    - cron: "30 18 * * *"
+  workflow_dispatch:
+    inputs:
+      stage:
+        description: "auto follows the schedule; 1-4 forces that message"
+        type: choice
+        options: ["auto", "1", "2", "3", "4"]
+        default: "auto"
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency: sale-messages
+
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Apply the message that is due
+        env:
+          STAGE: ${{ inputs.stage || 'auto' }}
+        run: python3 .github/scripts/apply_promo_stage.py "$STAGE"
+      - name: Publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if git diff --quiet -- promo.json; then
+            echo "Nothing to publish."
+            exit 0
+          fi
+          label=$(python3 -c 'import json; d = json.load(open("promo.json"))["lifetime"]; print(d["reason"]["default"] if d["active"] else "offer off")')
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Switch the sale message: $label" -- promo.json
+          git push
+          # Pages does not rebuild by itself after a push made with the workflow token.
+          gh api -X POST "repos/${GITHUB_REPOSITORY}/pages/builds"
